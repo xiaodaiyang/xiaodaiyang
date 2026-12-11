@@ -33,7 +33,7 @@
       <p>写代码时更在意能不能长期维护，不太追新。</p>
     </td>
     <td width="28%" align="center" valign="middle">
-      <img src="./assets/icon.svg" width="168" alt="小呆羊">
+      <img src="./assets/icon.svg" width="150" alt="小呆羊">
     </td>
   </tr>
 </table>
@@ -119,24 +119,20 @@ Web 工具。把照片转成可制作的拼豆底稿：291 色基准、MARD / CO
 
 ## 联系
 
-<table>
-  <tr>
-    <td width="70%" valign="top">
-      <ul>
-        <li>网站：<a href="https://xiaodaiyang.top">xiaodaiyang.top</a></li>
-        <li>GitHub：<a href="https://github.com/xiaodaiyang">@xiaodaiyang</a></li>
-        <li>微信小程序：搜索「小呆羊日记」</li>
-        <li>合作 / 反馈：通过网站的联系表单</li>
-      </ul>
-    </td>
-    <td width="30%" align="center" valign="middle">
-      <img src="./assets/wechat-qr.svg" width="150" alt="公众号二维码">
-      <br>
-      <sub>公众号</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://xiaodaiyang.top">网站</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/xiaodaiyang">GitHub</a>
+  &nbsp;·&nbsp;
+  微信小程序：搜索「小呆羊日记」
+  &nbsp;·&nbsp;
+  反馈：通过网站的联系表单
+</p>
 
 <p align="center">
-  <img src="./assets/footer.svg" alt="小呆羊智能科技工作室" width="100%">
+  <img src="./assets/wechat-qr.svg" width="140" alt="公众号二维码">
 </p>
+
+<p align="center"><sub>公众号</sub></p>
+
+<p align="center"><sub>© 2026 小呆羊智能科技工作室</sub></p>
