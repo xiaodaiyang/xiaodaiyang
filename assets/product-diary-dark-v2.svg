@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="小呆羊日记 · 微信小程序">
+  <defs>
+    <linearGradient id="icon-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6C5CE7"/>
+      <stop offset="0.55" stop-color="#4B3FA8"/>
+      <stop offset="1" stop-color="#241542"/>
+    </linearGradient>
+    <radialGradient id="icon-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#9BA8FF" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#9BA8FF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="icon-clip"><rect width="200" height="200" rx="48"/></clipPath>
+    <clipPath id="img-clip"><rect x="45" y="45" width="110" height="110" rx="26"/></clipPath>
+    <mask id="icon-moon-mask">
+      <rect width="200" height="200" fill="white"/>
+      <circle cx="171" cy="39" r="17" fill="black"/>
+    </mask>
+</defs>
+  <rect x="4" y="4" width="992" height="272" rx="24" fill="#16181D" stroke="#2A2D35"/>
+  <use href="#sheep-icon" xlink:href="#sheep-icon" transform="translate(36 48) scale(0.36)"/>
+  <text x="140" y="92" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="30" font-weight="700" fill="#F5F5F5">小呆羊日记</text>
+  <rect x="310" y="66" width="104" height="28" rx="14" fill="#C9F26A"/>
+  <text x="362" y="85" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="12.5" font-weight="600" fill="#1F2A0E">微信小程序</text>
+  <text x="36" y="162" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" fill="#A3A3A3">日记、计划、收支和小羊毛。</text>
+  <rect x="36" y="184" width="600" height="48" rx="12" fill="#1B1E24"/>
+  <text x="54" y="214" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="14" fill="#A3A3A3">今天也记一笔。</text>
+  <g>
+    <circle cx="38" cy="254" r="3.2" fill="#9BA8FF"/><text x="50" y="258" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="13" fill="#A3A3A3">日记</text>
+    <circle cx="136" cy="254" r="3.2" fill="#9BA8FF"/><text x="148" y="258" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="13" fill="#A3A3A3">计划</text>
+    <circle cx="234" cy="254" r="3.2" fill="#9BA8FF"/><text x="246" y="258" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="13" fill="#A3A3A3">收支</text>
+    <circle cx="332" cy="254" r="3.2" fill="#9BA8FF"/><text x="344" y="258" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="13" fill="#A3A3A3">小羊毛</text>
+  </g>
+  
+  <rect x="760" y="56" width="190" height="168" rx="18" fill="#1B1E24" stroke="#2A2D35"/>
+  <rect x="782" y="84" width="64" height="6" rx="3" fill="#9BA8FF" opacity="0.5"/>
+  <rect x="782" y="104" width="146" height="5" rx="2.5" fill="#737373" opacity="0.35"/>
+  <rect x="782" y="118" width="120" height="5" rx="2.5" fill="#737373" opacity="0.28"/>
+  <rect x="782" y="132" width="136" height="5" rx="2.5" fill="#737373" opacity="0.28"/>
+  <circle cx="922" cy="196" r="6" fill="#C9F26A"/>
+
+</svg>

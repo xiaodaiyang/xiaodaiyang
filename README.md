@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2">
-    <img src="./assets/hero-light.svg?v=2" alt="小呆羊 · 独立开发者 · 小呆羊智能科技工作室" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark-v2.svg">
+    <img src="./assets/hero-light-v2.svg" alt="小呆羊 · 独立开发者 · 小呆羊智能科技工作室" width="100%">
   </picture>
 </p>
 
@@ -17,8 +17,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/features-dark.svg?v=2">
-    <img src="./assets/features-light.svg?v=2" alt="小呆羊日记、小呆羊工坊、carapace、数字孪生素材" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/features-dark-v2.svg">
+    <img src="./assets/features-light-v2.svg" alt="小呆羊日记、小呆羊工坊、carapace、数字孪生素材" width="100%">
   </picture>
 </p>
 
@@ -33,7 +33,7 @@
       <p>写代码时更在意能不能长期维护，不太追新。</p>
     </td>
     <td width="28%" align="center" valign="middle">
-      <img src="./assets/icon.svg?v=2" width="150" alt="小呆羊">
+      <img src="./assets/icon-v2.svg" width="150" alt="小呆羊">
     </td>
   </tr>
 </table>
@@ -48,8 +48,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/product-diary-dark.svg?v=2">
-    <img src="./assets/product-diary-light.svg?v=2" alt="小呆羊日记 · 微信小程序" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/product-diary-dark-v2.svg">
+    <img src="./assets/product-diary-light-v2.svg" alt="小呆羊日记 · 微信小程序" width="100%">
   </picture>
 </p>
 
@@ -57,8 +57,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/product-workshop-dark.svg?v=2">
-    <img src="./assets/product-workshop-light.svg?v=2" alt="小呆羊工坊 · 照片转拼豆底稿" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/product-workshop-dark-v2.svg">
+    <img src="./assets/product-workshop-light-v2.svg" alt="小呆羊工坊 · 照片转拼豆底稿" width="100%">
   </picture>
 </p>
 
@@ -130,7 +130,7 @@ Web 工具。把照片转成可制作的拼豆底稿：291 色基准、MARD / CO
 </p>
 
 <p align="center">
-  <img src="./assets/wechat-qr.svg?v=2" width="140" alt="公众号二维码">
+  <img src="./assets/wechat-qr-v2.svg" width="140" alt="公众号二维码">
 </p>
 
 <p align="center"><sub>公众号</sub></p>
