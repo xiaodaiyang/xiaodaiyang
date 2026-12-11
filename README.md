@@ -1,196 +1,142 @@
-<a href="https://gitscore.live/xiaodaiyang">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/xiaodaiyang?style=card&theme=dark" />
-    <img src="https://gitscore.live/api/badge/xiaodaiyang?style=card" alt="GitScore for xiaodaiyang" />
-  </picture>
-</a>
-
-
-![GitHub Stats](https://github-immortality.vercel.app/api?username=xiaodaiyang)
-
-[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=xiaodaiyang&theme=dracula)]
-
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=xiaodaiyang)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xiaodaiyang/xiaodaiyang/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xiaodaiyang/xiaodaiyang/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/xiaodaiyang/xiaodaiyang/output/github-contribution-grid-snake.svg">
-</picture>
+<!-- 小呆羊 · GitHub 个人主页 -->
 
 <p align="center">
-   <img src="https://readme-typing-svg.herokuapp.com?color=28696B&size=21&center=true&lines=%E9%97%AA%E9%97%AA%E5%8F%91%E4%BA%AE%EF%BC%8C%E9%97%AA%E9%97%AA%E5%8F%91%E4%BA%AE;Achuan-2+%E7%A5%9D%E4%BD%A0%E4%BB%8A%E6%97%A5%E6%84%89%E5%BF%AB" alt="typing-svg">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <img src="./assets/hero-light.svg" alt="小呆羊 · 独立开发者 · 小呆羊智能科技工作室" width="100%">
+  </picture>
 </p>
 
-
-<img src="https://img.shields.io/badge/dynamic/json?label=GitHub&suffix=%20followers&query=%24.data.totalSubs&url=https%3A%2F%2Fapi.spencerwoo.com%2Fsubstats%2F%3Fsource%3Dgithub%26queryKey%3Dzhangsan&logo=github&longCache=true" />
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=zhangsan&show_icons=true&theme=transparent)
-
-### 📫 Reach me
-
-[![Twitter URL](https://img.shields.io/twitter/url?label=email&logo=gmail&style=social&url=http%3A%2F%2Fmailto%3Acontact.ismailhabibi%40gmail.com)](mailto:contact.ismailhabibi@gmail.com)
-[![Twitter URL](https://img.shields.io/twitter/url?label=LinkedIn&logo=linkedin&style=social&url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fismailhabibi)](https://linkedin.com/in/ismailhabibi)
-[![Twitter Follow](https://img.shields.io/twitter/follow/ismlhbb?style=social)](https://twitter.com/intent/follow?screen_name=ismlhbb)
-[![Twitter URL](https://img.shields.io/twitter/url?label=Facebook&logo=Facebook&style=social&url=https%3A%2F%2Ffacebook.com%2Fismlhbb)](https://facebook.com/ismlhbb)
-[![Twitter URL](https://img.shields.io/twitter/url?label=Instagram&logo=Instagram&style=social&url=https%3A%2F%2Finstagram.com%2Fismlhbb)](https://instagram.com/ismlhbb)
-[![Twitter URL](https://img.shields.io/twitter/url?label=Line&logo=Line&style=social&url=http%3A%2F%2Fline.me%2Fti%2Fp%2F~ismlhbb)](http://line.me/ti/p/~ismlhbb)
-[![Twitter URL](https://img.shields.io/twitter/url?label=Steam&logo=steam&style=social&url=https%3A%2F%2Fsteamcommunity.com%2Fid%2Fismlhbb)](https://steamcommunity.com/id/ismlhbb)
-[![Twitter URL](https://img.shields.io/twitter/url?label=Telegram&logo=telegram&style=social&url=https%3A%2F%2Ft.me%2Fismlhbb)](https://t.me/ismlhbb)
-[![Twitter URL](https://img.shields.io/twitter/url?label=letterboxd&logo=Letterboxd&style=social&url=https%3A%2F%2Fletterboxd.com%2Fismlhbb)](https://letterboxd.com/ismlhbb)
-[![Twitter URL](https://img.shields.io/twitter/url?label=DeviantArt&logo=deviantart&logoColor=black&style=social&url=https%3A%2F%2Fdeviantart.com%2Fismlhbb)](https://deviantart.com/ismlhbb)
-[![Reddit User Karma](https://img.shields.io/reddit/user-karma/combined/sinner98?style=social)](https://reddit.com/u/sinner98)
-
-### ✨Visitors
-
-[![ViewCount](https://views.whatilearened.today/views/github/ismlhbb/ismlhbb.svg?cache=remove)](#)
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=d91c25&height=260&section=header&text=NAME&fontSize=90&animation=fadeIn&fontAlignY=38&desc=简介&descAlignY=55&descAlign=60" width="100%" />
-</div>
-
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-
-<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/-java-E34A86?style=flat-square&logo=java"/>
-<img src="https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c"/>
-<img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3"/>
-<img src="https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap"/>
-<img src="https://img.shields.io/badge/-Heroku-430098?style=flat-square&logo=heroku"/>
-
-<p align = "center">
-<img width="50%" src="https://github-readme-streak-stats.herokuapp.com/?user=wanghao221&show_icons=true&locale=en&layout=compact&theme=radical&line_height=0" />
+<p align="center">
+  <a href="https://xiaodaiyang.top"><b>小呆羊工坊</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/xiaodaiyang?tab=repositories">开源仓库</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/xiaodaiyang">GitHub</a>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/features-dark.svg">
+    <img src="./assets/features-light.svg" alt="小呆羊日记、小呆羊工坊、carapace、数字孪生素材" width="100%">
+  </picture>
+</p>
 
-[TOC]
+## 关于
 
-#  如何在github上写出漂亮的readme.md
+<table>
+  <tr>
+    <td width="72%" valign="top">
+      <p>我是<b>小呆羊</b>，独立开发者，经营<b>小呆羊智能科技工作室</b>。工作室 2025 年成立于广东，做 Web 工具、小程序和可视化。</p>
+      <p>现在主要维护两个自己的产品：拼豆图纸工具<a href="https://xiaodaiyang.top">小呆羊工坊</a>，和生活记录小程序<b>小呆羊日记</b>。</p>
+      <p>另外维护几个偏工程的项目：打包浏览器游戏的逆向工具 <a href="https://github.com/xiaodaiyang/carapace">carapace</a>、工业数字孪生素材库，以及软件测试赛项的备考资料。</p>
+      <p>写代码时更在意能不能长期维护，不太追新。</p>
+    </td>
+    <td width="28%" align="center" valign="middle">
+      <img src="./assets/icon.svg" width="168" alt="小呆羊">
+    </td>
+  </tr>
+</table>
 
-## :black_nib: 问题描述:pencil2:
+## 现在
 
-### :scream:别人写的readme文档竟如此漂亮:scream_cat:
+- **小呆羊日记** · 微信小程序 — 日记、计划、收支和小羊毛，最近在打磨记录体验。
+- **小呆羊工坊** · Web — 照片转拼豆底稿，最近在做 29×29 分板打印和 3D 敲豆模具。
+- **carapace** · 开源 — 浏览器游戏逆向工作台，最近在补容器格式和证据化报告。
 
-最近自己利用hexo+github服务器搭建的个人博客域名到期，突发奇想直接用github page搭建自己的个人博客。以前采用hexo 搭建博客的缺点是，换一台电脑就不能用了，这是然人很烦恼的一件事。今天就去翻了翻大佬的github仓库，发现大佬一般是自己在github仓库的readme中做项目介绍。而且，大佬的项目介绍写的那个靓，如下图所示
+## 产品
 
-<img src=".\images\OthersMarkdownFile.PNG" style="zoom:40%">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/product-diary-dark.svg">
+    <img src="./assets/product-diary-light.svg" alt="小呆羊日记 · 微信小程序" width="100%">
+  </picture>
+</p>
 
-花花绿绿的标签和图标，是不是看起来很赏心悦目:heart:
+微信小程序。记日记、排计划、记一笔收支，顺手攒一点小羊毛。界面是紫色夜晚的样子，微信搜索「小呆羊日记」可以找到。
 
-### :worried:再看看我写的readme文档:joy:
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/product-workshop-dark.svg">
+    <img src="./assets/product-workshop-light.svg" alt="小呆羊工坊 · 照片转拼豆底稿" width="100%">
+  </picture>
+</p>
 
-<img src=".\images\OurMarkdowFileFormate.PNG"  style="zoom:40%">
+Web 工具。把照片转成可制作的拼豆底稿：291 色基准、MARD / COCO 色号、29×29 分板 PDF、3D 敲豆模具。编辑与预览都在浏览器本地完成。
 
-就不过多评价了，看起来是如此的刻板，条条款款到还是挺清晰的，哈哈哈，就是缺少色彩感了。看着让人容易犯困
+<p align="right"><a href="https://xiaodaiyang.top">进入小呆羊工坊 →</a></p>
 
+## 开源
 
+| 项目 | 说明 | 语言 |
+| :--- | :--- | :--- |
+| **[carapace](https://github.com/xiaodaiyang/carapace)** | 打包浏览器游戏的逆向工作台：容器识别、静态解包、证据链报告。 | Python |
+| **[digital-twin-asset-kit](https://xiaodaiyang.github.io/digital-twin-asset-kit/)** | 2,055 个工业与水处理素材，面向数字孪生、SCADA/HMI。 | SVG |
+| **[guangdong-software-testing-competition](https://xiaodaiyang.github.io/guangdong-software-testing-competition/)** | 广东省高职软件测试赛项备考资源库。 | Java |
 
-## :thinking: 那么别人是如何写出那么好看的readme文档的呢:question:
+## 技术栈
 
-### :+1: readme.md的介绍:+1:
+| 前端 | 后端 | 工具 | 可视化 |
+| :--- | :--- | :--- | :--- |
+| TypeScript · Vue · React | Python · Node.js · Java | Blender · Docker · Git · Linux · Figma | ECharts · Three.js · SVG |
 
-github上的readme.md是采用markdown语言编写，markdown语言的特点是，其格式编写方便。并且兼容latex，latex是用于非常强大的排版能力与office并列，对于有编程基础的人并不陌生，其排版能力非常强大，在文本编辑过程中，可以不用鼠标。 
+## 数据
 
-### :kissing_smiling_eyes:markdown的emoji编辑功能:kiss:
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-immortality.vercel.app/api?username=xiaodaiyang&theme=dark">
+    <img width="62%" src="https://github-immortality.vercel.app/api?username=xiaodaiyang" alt="GitHub 修仙">
+  </picture>
+</p>
 
-markdown除了类似latex的强大排版功能外，还具有emoji功能，那么它的表情功能怎么用呢？
+<p align="center"><sub>GitHub 修仙</sub></p>
 
-```
-:emoji:
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=xiaodaiyang&hide_border=true&background=00000000&ring=9BA8FF&fire=7EA0FF&currStreakLabel=9BA8FF&sideLabels=9BA8FF&dates=6B7280&currStreakNum=F3F4F6&sideNums=F3F4F6">
+    <img width="70%" src="https://streak-stats.demolab.com?user=xiaodaiyang&hide_border=true&background=00000000&ring=5B4BDB&fire=4F7CFF&currStreakLabel=5B4BDB&sideLabels=5B4BDB&dates=6B7280&currStreakNum=111827&sideNums=111827" alt="连续贡献">
+  </picture>
+</p>
 
-markdown及github支持的表情有哪些呢？可以通过以下两个网站查
+<p align="center"><sub>连续贡献</sub></p>
 
-- [webfx](https://www.webfx.com/tools/emoji-cheat-sheet/)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=xiaodaiyang&bg_color=00000000&color=9BA8FF&line=9BA8FF&point=7EA0FF&area=true&area_color=1A2340&hide_border=true&grid_color=26304A&axis_color=9CA3AF&days=30&custom_title=%E6%9C%80%E8%BF%91%2030%20%E5%A4%A9&title_color=F3F4F6&cb=20261211">
+    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=xiaodaiyang&bg_color=00000000&color=5B4BDB&line=5B4BDB&point=4F7CFF&area=true&area_color=EEF0FF&hide_border=true&grid_color=D9DEF0&axis_color=6B7280&days=30&custom_title=%E6%9C%80%E8%BF%91%2030%20%E5%A4%A9&title_color=111827&cb=20261211" alt="最近 30 天贡献">
+  </picture>
+</p>
 
-- [emojipedia](https://emojipedia.org/)
+## 贡献
 
-### :whale:Shields.io 提供大量的标签 :feet:
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xiaodaiyang/xiaodaiyang/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xiaodaiyang/xiaodaiyang/output/snake-light.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/xiaodaiyang/xiaodaiyang/output/snake-light.svg" alt="GitHub 贡献蛇">
+  </picture>
+</p>
 
-readme项目说明文档中，有如下图的标签
+## 联系
 
-<img src="./images/Capture.PNG" style="zoom:50%">
+<table>
+  <tr>
+    <td width="70%" valign="top">
+      <ul>
+        <li>网站：<a href="https://xiaodaiyang.top">xiaodaiyang.top</a></li>
+        <li>GitHub：<a href="https://github.com/xiaodaiyang">@xiaodaiyang</a></li>
+        <li>微信小程序：搜索「小呆羊日记」</li>
+        <li>合作 / 反馈：通过网站的联系表单</li>
+      </ul>
+    </td>
+    <td width="30%" align="center" valign="middle">
+      <img src="./assets/wechat-qr.svg" width="150" alt="公众号二维码">
+      <br>
+      <sub>公众号</sub>
+    </td>
+  </tr>
+</table>
 
-这些标签是怎么来的呢？可以查阅[shields.io](shields.io)进行引用，其中，build pass等标签，很多都需要采用`travis CI 、Appvexyor CI或 Circle CI`进行运行检测 [^1]。
-
-那么我们如何给自己的readme.md添加标签呢？查阅[shields.io](shields.io) 网站各个图标怎么引用
-
-#### :maple_leaf: shields.io中有动态的图标![brightgreen](https://img.shields.io/badge/-shields.io中有动态的图标-brightgreen)
-
-如下需要相应的平台支持,图标显示格式可以查阅[shields.io](shields.io) 
-
-```
-twitter follow        /twitter/follow/:user?label=Follow
-github follow         /github/followers/:user?label=Follow
-github license        /github/license/:user/:repo
-```
-
-
-
-#### :articulated_lorry: shield.io也有静态badge![orange](https://img.shields.io/badge/-shield.io也有静态badge-orange)
-
-##### 静态badge命名格式
-
-```
-https://img.shields.io/badge/<LABEL>-<MESSAGE>-<COLOR>
-or
-https://img.shields.io/static/v1?label=<LABEL>&message=<MESSAGE>&color=<COLOR>
-```
-
-#### :alarm_clock: Colors![ff69b4](https://img.shields.io/badge/-Colors-ff69b4)
-
-![brightgreen](https://img.shields.io/badge/-brightgreen-brightgreen)![green](https://img.shields.io/badge/-green-green)![yellowgreen](https://img.shields.io/badge/-yellowgreen-yellowgreen)![yellow](https://img.shields.io/badge/-yellow-yellow)![orange](https://img.shields.io/badge/-orange-orange)![red](https://img.shields.io/badge/-red-red)![blue](https://img.shields.io/badge/-blue-blue)![lightgrey](https://img.shields.io/badge/-lightgrey-lightgrey)
-![success](https://img.shields.io/badge/-success-success)![important](https://img.shields.io/badge/-important-important)![critical](https://img.shields.io/badge/-critical-critical)![informational](https://img.shields.io/badge/-informational-informational)![inactive](https://img.shields.io/badge/-inactive-inactive)
-![blueviolet](https://img.shields.io/badge/-blueviolet-blueviolet)![ff69b4](https://img.shields.io/badge/-ff69b4-ff69b4)![9cf](https://img.shields.io/badge/-9cf-9cf)
-
-#### :frog: 示例![blueviolet](https://img.shields.io/badge/-示例-blueviolet)
-
-license标签
-
-```
-![License](https://img.shields.io/badge/license-MIT-yellow) #静态badge图标
-![github license](https://img.shields.io/github/license/:user/:repo) #动态连接github仓库的图标
-```
-
-![License](https://img.shields.io/badge/license-MIT-yellow)
-
-![github license](https://img.shields.io/github/license/:user/:repo)
-
-twitter标签
-
-```
-![Twitter](https://img.shields.io/twitter/follow/:user? label=Follow) #动态连接twitter账户的图标
-![Twitter](https://img.shields.io/twitter/follow/:user? style=social) #采用社交图标
-```
-
-![Twitter:y](https://img.shields.io/twitter/follow/:y? label=Follow)
-
-![Twitter: y](https://img.shields.io/twitter/follow/:y?style=social)
-
-language标签
-
-```
-![Language](https://img.shields.io/badge/language-c++-brightgreen)  #静态图标
-```
-
-![Language](https://img.shields.io/badge/language-c++-brightgreen)
-
- 
-
-Documentation标签
-
-```
-![Documentation](https://img.shields.io/badge/documentation-yes-brightgreen)
-```
-
-![Documentation](https://img.shields.io/badge/documentation-yes-brightgreen)
-
-## :memo:License:sparkling_heart:
-
-这个有关github上优美的readme编写介绍，由Hubery-Lee编写，喜欢:heart:请收藏给一个赞吧:thumbsup:
-
-[^1]:travis CI 等均是持续式集成开发工具，其中travis CI是用户量最多的。Travis CI 提供的是持续集成服务（Continuous Integration，简称 CI）。它绑定 Github 上面的项目，只要有新的代码，就会自动抓取。然后，提供一个运行环境，执行测试，完成构建，还能部署到服务器。持续集成指的是只要代码有变更，就自动运行构建和测试，反馈运行结果。确保符合预期以后，再将新代码"集成"到主干。持续集成的好处在于，每次代码的小幅变更，就能看到运行结果，从而不断累积小的变更，而不是在开发周期结束时，一下子合并一大块代码。
-
-Copyright :copyright:2019 [Hubery-Lee](https://github.com/Hubery-Lee)
+<p align="center">
+  <img src="./assets/footer.svg" alt="小呆羊智能科技工作室" width="100%">
+</p>
